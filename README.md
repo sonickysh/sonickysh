@@ -46,4 +46,5 @@ I love collaborating with like-minded innovators to **solve problems with purpos
 <p align="center">
   <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=sonickysh&show_icons=true&theme=tokyonight&include_all_commits=true" height="165"/>
   <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=sonickysh&layout=compact&theme=tokyonight" height="165"/>
+  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=sonickysh&theme=tokyonight-duo&short_numbers=true&card_width=500&card_height=200" alt="GitHub Streak" /></a>
 </p>
